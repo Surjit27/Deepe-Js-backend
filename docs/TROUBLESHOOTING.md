@@ -32,6 +32,14 @@ Quick fixes for local Deepe API development.
 2. Store provider secrets via admin UI; masked values are not re-sent to the browser.
 3. Check `docker compose logs api` for SendGrid/SMTP transport errors.
 
+## Docker volumes look stale
+
+If migrations fail on an old volume:
+
+1. `docker compose down` (add `-v` only when you can wipe local data).
+2. `docker compose up -d postgres mongo redis` then redeploy migrations.
+3. Re-seed admin user per `README.md` if you wiped Postgres.
+
 ## Prisma vs `ai` schema
 
 Never run Prisma migrations against schema **`ai`**—that schema is owned by Python Alembic. If you see cross-schema errors, review `Python-backend/docs/SCHEMA_ARCHITECTURE.md`.
@@ -41,4 +49,4 @@ Never run Prisma migrations against schema **`ai`**—that schema is owned by Py
 - [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md)
 - [../README.md](../README.md) — Docker-first runbook
 
-*Last updated: 2026-11-28*
+*Last updated: 2026-11-29*
