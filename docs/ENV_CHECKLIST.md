@@ -11,7 +11,9 @@ Copy from `.env.example` and verify before first boot:
 | `INTERNAL_API_KEY` | Calls to Python `:4100` |
 | `PYTHON_BACKEND_URL` | Base URL for worker |
 | `AI_WORKER_*` | Optional provider keys proxied from Node |
+| `CORS_ORIGIN` / allowed origins | Local Vite `http://*.localhost:5173` |
+| `CLIENT_SCHEMA` | Tenant schema naming for migrations |
 
 After edits: `docker compose up -d` and `npx prisma migrate deploy`.
 
-*Last updated: 2026-11-28*
+*Last updated: 2026-11-29*
