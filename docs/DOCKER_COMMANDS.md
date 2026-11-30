@@ -7,8 +7,9 @@ docker compose up -d              # databases + API
 docker compose logs -f api        # tail API
 docker compose ps                 # health
 npx prisma migrate deploy         # apply SQL migrations
+docker compose restart api        # after .env changes without full down
 ```
 
 Python worker runs **outside** this Compose file on port **4100** unless you add a service—see `Python-backend/README.md`.
 
-*Last updated: 2026-11-29*
+*Last updated: 2026-11-30*
