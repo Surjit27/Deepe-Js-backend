@@ -44,9 +44,15 @@ If migrations fail on an old volume:
 
 Never run Prisma migrations against schema **`ai`**—that schema is owned by Python Alembic. If you see cross-schema errors, review `Python-backend/docs/SCHEMA_ARCHITECTURE.md`.
 
+## Redis OOM or jobs stalled
+
+1. `docker compose exec redis redis-cli INFO memory` — watch `used_memory`.
+2. Flush dev keys only if safe: `redis-cli FLUSHDB` inside the container.
+3. Restart API after Redis recovery so BullMQ workers reconnect.
+
 ## Related docs
 
 - [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md)
 - [../README.md](../README.md) — Docker-first runbook
 
-*Last updated: 2026-11-29*
+*Last updated: 2026-11-30*
