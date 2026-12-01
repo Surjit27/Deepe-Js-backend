@@ -14,7 +14,8 @@ Copy from `.env.example` and verify before first boot:
 | `CORS_ORIGIN` / allowed origins | Local Vite `http://*.localhost:5173` |
 | `CLIENT_SCHEMA` | Tenant schema naming for migrations |
 | `PORT` | API listen (default **4000** in dev) |
+| `NODE_ENV` | `development` vs `production` logging + error surfaces |
 
 After edits: `docker compose up -d` and `npx prisma migrate deploy`.
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-01*
