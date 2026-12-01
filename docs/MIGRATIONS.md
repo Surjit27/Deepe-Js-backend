@@ -12,4 +12,6 @@ Ship schema docs on `main` via PR merge or owner push—same as application migr
 
 **Rollback:** do not delete applied migration folders; add a forward fix migration instead (especially on shared dev databases).
 
+Merged doc edits use the same **`main`** branch as migration SQL.
+
 *Last updated: 2026-12-01*
