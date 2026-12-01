@@ -50,9 +50,13 @@ Never run Prisma migrations against schema **`ai`**—that schema is owned by Py
 2. Flush dev keys only if safe: `redis-cli FLUSHDB` inside the container.
 3. Restart API after Redis recovery so BullMQ workers reconnect.
 
+## `prisma generate` / client out of date
+
+After pulling `main`, run `npx prisma generate` on the host (or inside the API container) when `schema.prisma` changed. Symptoms: runtime import errors referencing missing Prisma delegates.
+
 ## Related docs
 
 - [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md)
 - [../README.md](../README.md) — Docker-first runbook
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-01*
