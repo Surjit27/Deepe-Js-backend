@@ -10,4 +10,6 @@ Workflow: edit `prisma/schema.prisma` → `npx prisma migrate dev` (local) → c
 
 Ship schema docs on `main` via PR merge or owner push—same as application migrations.
 
-*Last updated: 2026-11-30*
+**Rollback:** do not delete applied migration folders; add a forward fix migration instead (especially on shared dev databases).
+
+*Last updated: 2026-12-01*
