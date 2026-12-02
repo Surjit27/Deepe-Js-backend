@@ -59,4 +59,8 @@ After pulling `main`, run `npx prisma generate` on the host (or inside the API c
 - [PROJECT_AND_SCOPE.md](./PROJECT_AND_SCOPE.md)
 - [../README.md](../README.md) — Docker-first runbook
 
-*Last updated: 2026-12-01*
+## History APIs return empty `total`
+
+Ensure pagination query params match what the Frontend sends (`limit`, `offset`, `sort`, `order`). 404 means the route is not deployed on the running API image.
+
+*Last updated: 2026-12-02*
