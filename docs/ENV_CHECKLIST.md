@@ -20,4 +20,4 @@ After edits: `docker compose up -d` and `npx prisma migrate deploy`.
 
 | `LOG_LEVEL` | Optional verbosity for Docker API logs |
 
-*Last updated: 2026-12-02*
+*Last updated: 2026-12-03*
