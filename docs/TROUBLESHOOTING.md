@@ -63,4 +63,8 @@ After pulling `main`, run `npx prisma generate` on the host (or inside the API c
 
 Ensure pagination query params match what the Frontend sends (`limit`, `offset`, `sort`, `order`). 404 means the route is not deployed on the running API image.
 
-*Last updated: 2026-12-02*
+## TOTP / 2FA test codes fail in dev
+
+Confirm server clock is accurate; use a fresh QR enrollment after DB wipe.
+
+*Last updated: 2026-12-03*
