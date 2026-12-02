@@ -18,4 +18,6 @@ Copy from `.env.example` and verify before first boot:
 
 After edits: `docker compose up -d` and `npx prisma migrate deploy`.
 
-*Last updated: 2026-12-01*
+| `LOG_LEVEL` | Optional verbosity for Docker API logs |
+
+*Last updated: 2026-12-02*
