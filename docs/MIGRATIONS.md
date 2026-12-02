@@ -14,4 +14,6 @@ Ship schema docs on `main` via PR merge or owner push—same as application migr
 
 Merged doc edits use the same **`main`** branch as migration SQL.
 
-*Last updated: 2026-12-01*
+Client-schema SQL files must ship in the **same PR** as any Node route that depends on them.
+
+*Last updated: 2026-12-02*
