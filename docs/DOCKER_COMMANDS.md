@@ -13,4 +13,6 @@ docker compose logs postgres      # migration connection issues
 
 Python worker runs **outside** this Compose file on port **4100** unless you add a service—see `Python-backend/README.md`.
 
-*Last updated: 2026-12-01*
+| Inspect DB | `docker compose exec postgres psql -U postgres -d deepe` |
+
+*Last updated: 2026-12-02*
