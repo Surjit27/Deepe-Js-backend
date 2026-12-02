@@ -8,6 +8,7 @@ Express API — PostgreSQL + MongoDB + Redis (BullMQ). **Runs in Docker** (API +
 **Docker commands:** [docs/DOCKER_COMMANDS.md](docs/DOCKER_COMMANDS.md)  
 **Migrations:** [docs/MIGRATIONS.md](docs/MIGRATIONS.md)  
 **History API:** [docs/HISTORY_API.md](docs/HISTORY_API.md)  
+**Security:** [docs/SECURITY.md](docs/SECURITY.md)  
 **GitHub integration branch:** `main`.
 
 ## Requirements
