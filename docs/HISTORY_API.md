@@ -7,4 +7,6 @@ Audit lists live under routes wired in `clientHistory` and admin history modules
 
 Apply latest Prisma migrations before testing history screens.
 
-*Last updated: 2026-12-02*
+Filter params are additive—ship backend support before exposing new filters in admin tables.
+
+*Last updated: 2026-12-03*
