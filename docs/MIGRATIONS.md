@@ -16,4 +16,4 @@ Merged doc edits use the same **`main`** branch as migration SQL.
 
 Client-schema SQL files must ship in the **same PR** as any Node route that depends on them.
 
-*Last updated: 2026-12-02*
+*Last updated: 2026-12-04*
