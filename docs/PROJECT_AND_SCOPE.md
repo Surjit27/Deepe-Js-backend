@@ -123,6 +123,7 @@ Optional Node-on-host dev: Node 20+, `npm run docker:db`, Redis up, `npm run dev
 | **Migrations** | [MIGRATIONS.md](./MIGRATIONS.md) |
 | **History API** | [HISTORY_API.md](./HISTORY_API.md) |
 | **Security** | [SECURITY.md](./SECURITY.md) |
+| **Feature flags** | [FEATURE_FLAGS.md](./FEATURE_FLAGS.md) |
 
 When system scope changes, update the matching sections in **all three** `PROJECT_AND_SCOPE.md` copies and bump the *Last updated* line below.
 
@@ -140,4 +141,4 @@ This does **not** modify global Git configuration.
 
 ---
 
-*Last updated: 2026-12-03 — keep in sync with sibling copies in `Frontend/docs/` and `Python-backend/docs/` when system scope changes.*
+*Last updated: 2026-12-04 — keep in sync with sibling copies in `Frontend/docs/` and `Python-backend/docs/` when system scope changes.*
