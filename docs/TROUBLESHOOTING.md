@@ -67,4 +67,8 @@ Ensure pagination query params match what the Frontend sends (`limit`, `offset`,
 
 Confirm server clock is accurate; use a fresh QR enrollment after DB wipe.
 
-*Last updated: 2026-12-03*
+## Feature flags 404 on client
+
+Run migrations and seed flags; client route is registered only on builds that include `featureFlags.routes`.
+
+*Last updated: 2026-12-04*
