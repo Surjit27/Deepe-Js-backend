@@ -5,4 +5,6 @@
 - Admin routes require **admin** role; client routes enforce tenant scope via session.
 - Treat email provider secrets as server-only (masked in API responses).
 
-*Last updated: 2026-12-03*
+Enable **two-factor** for admin accounts in shared dev databases when testing security flows.
+
+*Last updated: 2026-12-04*
