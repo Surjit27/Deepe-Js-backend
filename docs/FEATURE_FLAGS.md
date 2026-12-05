@@ -4,4 +4,6 @@ Admin CRUD under feature-flag routes; client read model at `GET /api/client/feat
 
 Persisted via Prisma after `restore feature flags` migrations—see repository `featureFlags` modules.
 
-*Last updated: 2026-12-04*
+Bulk-disable flags only in dev—production should toggle per `navPath` to avoid locking out support.
+
+*Last updated: 2026-12-05*
