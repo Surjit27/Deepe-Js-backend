@@ -9,4 +9,6 @@ Apply latest Prisma migrations before testing history screens.
 
 Filter params are additive—ship backend support before exposing new filters in admin tables.
 
-*Last updated: 2026-12-03*
+Email and job history share pagination helpers—keep response shape consistent across admin routes.
+
+*Last updated: 2026-12-05*
