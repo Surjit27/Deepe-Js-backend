@@ -4,4 +4,6 @@
 
 Keep field names stable when extending—Frontend admin section binds directly to API keys.
 
-*Last updated: 2026-12-05*
+Validate enums server-side even when the admin UI only offers dropdowns.
+
+*Last updated: 2026-12-06*
