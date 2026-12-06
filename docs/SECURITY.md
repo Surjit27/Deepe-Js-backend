@@ -7,4 +7,6 @@
 
 Enable **two-factor** for admin accounts in shared dev databases when testing security flows.
 
-*Last updated: 2026-12-04*
+Lock down **signup** rate limits before exposing home portal to the public internet.
+
+*Last updated: 2026-12-06*
