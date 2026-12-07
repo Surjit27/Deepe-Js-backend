@@ -12,6 +12,8 @@ Express API — PostgreSQL + MongoDB + Redis (BullMQ). **Runs in Docker** (API +
 **Feature flags:** [docs/FEATURE_FLAGS.md](docs/FEATURE_FLAGS.md)  
 **Personal settings:** [docs/PERSONAL_SETTINGS.md](docs/PERSONAL_SETTINGS.md)  
 **Two-factor auth:** [docs/TWO_FACTOR.md](docs/TWO_FACTOR.md)  
+**Email providers:** [docs/EMAIL_PROVIDERS.md](docs/EMAIL_PROVIDERS.md)  
+**API tokens:** [docs/API_TOKENS.md](docs/API_TOKENS.md)  
 **GitHub integration branch:** `main`.
 
 ## Requirements
