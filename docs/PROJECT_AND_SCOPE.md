@@ -126,6 +126,8 @@ Optional Node-on-host dev: Node 20+, `npm run docker:db`, Redis up, `npm run dev
 | **Feature flags** | [FEATURE_FLAGS.md](./FEATURE_FLAGS.md) |
 | **Personal settings** | [PERSONAL_SETTINGS.md](./PERSONAL_SETTINGS.md) |
 | **Two-factor auth** | [TWO_FACTOR.md](./TWO_FACTOR.md) |
+| **Email providers** | [EMAIL_PROVIDERS.md](./EMAIL_PROVIDERS.md) |
+| **API token providers** | [API_TOKENS.md](./API_TOKENS.md) |
 
 When system scope changes, update the matching sections in **all three** `PROJECT_AND_SCOPE.md` copies and bump the *Last updated* line below.
 
@@ -143,4 +145,4 @@ This does **not** modify global Git configuration.
 
 ---
 
-*Last updated: 2026-12-06 — keep in sync with sibling copies in `Frontend/docs/` and `Python-backend/docs/` when system scope changes.*
+*Last updated: 2026-12-07 — keep in sync with sibling copies in `Frontend/docs/` and `Python-backend/docs/` when system scope changes.*
