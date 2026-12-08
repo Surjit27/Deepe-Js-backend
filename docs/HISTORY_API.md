@@ -11,4 +11,6 @@ Filter params are additive—ship backend support before exposing new filters in
 
 Email and job history share pagination helpers—keep response shape consistent across admin routes.
 
-*Last updated: 2026-12-05*
+Export large histories via pagination loops—avoid unbounded `limit` in scripts.
+
+*Last updated: 2026-12-08*
