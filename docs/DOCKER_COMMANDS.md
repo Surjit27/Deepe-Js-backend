@@ -15,4 +15,4 @@ Python worker runs **outside** this Compose file on port **4100** unless you add
 
 | Inspect DB | `docker compose exec postgres psql -U postgres -d deepe` |
 
-*Last updated: 2026-12-02*
+*Last updated: 2026-12-08*
