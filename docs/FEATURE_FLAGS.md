@@ -6,4 +6,6 @@ Persisted via Prisma after `restore feature flags` migrations—see repository `
 
 Bulk-disable flags only in dev—production should toggle per `navPath` to avoid locking out support.
 
-*Last updated: 2026-12-05*
+Feature flags are unrelated to **role page permissions**—both can hide UI for different reasons.
+
+*Last updated: 2026-12-08*
