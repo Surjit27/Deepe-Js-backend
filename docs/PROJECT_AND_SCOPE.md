@@ -129,6 +129,7 @@ Optional Node-on-host dev: Node 20+, `npm run docker:db`, Redis up, `npm run dev
 | **Email providers** | [EMAIL_PROVIDERS.md](./EMAIL_PROVIDERS.md) |
 | **API token providers** | [API_TOKENS.md](./API_TOKENS.md) |
 | **Role permissions** | [ROLE_PERMISSIONS.md](./ROLE_PERMISSIONS.md) |
+| **Client access API** | [CLIENT_ACCESS_API.md](./CLIENT_ACCESS_API.md) |
 
 When system scope changes, update the matching sections in **all three** `PROJECT_AND_SCOPE.md` copies and bump the *Last updated* line below.
 
@@ -146,4 +147,4 @@ This does **not** modify global Git configuration.
 
 ---
 
-*Last updated: 2026-12-08 — keep in sync with sibling copies in `Frontend/docs/` and `Python-backend/docs/` when system scope changes.*
+*Last updated: 2026-12-09 — keep in sync with sibling copies in `Frontend/docs/` and `Python-backend/docs/` when system scope changes.*
