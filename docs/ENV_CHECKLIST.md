@@ -20,4 +20,6 @@ After edits: `docker compose up -d` and `npx prisma migrate deploy`.
 
 | `LOG_LEVEL` | Optional verbosity for Docker API logs |
 
-*Last updated: 2026-12-03*
+| `REDIS_URL` | Required for BullMQ—see [BULLMQ.md](./BULLMQ.md) |
+
+*Last updated: 2026-12-10*
