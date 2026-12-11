@@ -15,4 +15,6 @@ Python worker runs **outside** this Compose file on port **4100** unless you add
 
 | Inspect DB | `docker compose exec postgres psql -U postgres -d deepe` |
 
-*Last updated: 2026-12-08*
+Restart Redis container if BullMQ jobs stop dequeuing without API errors.
+
+*Last updated: 2026-12-11*
