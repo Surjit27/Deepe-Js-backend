@@ -1,3 +1,5 @@
+import { assertValidFeatureFlagKey } from '../lib/featureFlagKey.js'
+import { httpError } from '../lib/httpError.js'
 import {
   deleteClientOverride,
   insertFeatureFlag,
@@ -6,14 +8,6 @@ import {
   updateFeatureFlag,
   upsertClientOverride,
 } from '../repositories/featureFlags.repository.js'
-
-const KEY_RE = /^[a-z][a-z0-9_.]{1,63}$/
-
-function httpError(status, message) {
-  const err = new Error(message)
-  err.status = status
-  return err
-}
 
 function toPublicFlag(row, override) {
   const enabled = override !== undefined ? override.enabled : row.default_enabled
@@ -35,9 +29,8 @@ export async function adminListFeatureFlags() {
 }
 
 export async function adminCreateFeatureFlag(body) {
-  const key = String(body?.key ?? '').trim().toLowerCase()
+  const key = assertValidFeatureFlagKey(body?.key)
   const label = String(body?.label ?? '').trim()
-  if (!KEY_RE.test(key)) throw httpError(400, 'Flag key must be lowercase letters, numbers, dots, or underscores')
   if (!label) throw httpError(400, 'Label is required')
   const row = await insertFeatureFlag({
     key,
