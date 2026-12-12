@@ -13,4 +13,6 @@ Email and job history share pagination helpers—keep response shape consistent 
 
 Export large histories via pagination loops—avoid unbounded `limit` in scripts.
 
-*Last updated: 2026-12-08*
+Job history endpoints should mirror event audit field names where possible.
+
+*Last updated: 2026-12-12*
