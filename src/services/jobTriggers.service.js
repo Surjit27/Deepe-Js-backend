@@ -1,3 +1,4 @@
+import { recurrenceLabel } from '../lib/jobSchedule.js'
 import { syncTimeTrigger, enqueueNow, jobsEnabled } from '../jobs/runner.js'
 import {
   deleteJobTrigger,
@@ -25,6 +26,7 @@ export function toPublicJobTrigger(row) {
     name: row.name,
     trigger: row.trigger_type,
     recurrence: row.recurrence,
+    recurrenceLabel: recurrenceLabel(row.recurrence),
     startAt: row.start_at,
     eventName: row.event_name,
     dependsOn: row.depends_on ?? '',
