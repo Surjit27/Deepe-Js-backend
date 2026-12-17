@@ -7,6 +7,8 @@ export function rateLimit({ windowMs, max, name }) {
     const now = Date.now()
     const recent = (buckets.get(key) ?? []).filter((t) => now - t < windowMs)
     if (recent.length >= max) {
+      const retryAfterSec = Math.ceil(windowMs / 1000)
+      res.set('Retry-After', String(retryAfterSec))
       return res.status(429).json({ error: 'Too many requests. Try again shortly.' })
     }
     recent.push(now)
