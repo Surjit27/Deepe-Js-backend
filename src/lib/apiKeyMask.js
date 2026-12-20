@@ -4,9 +4,13 @@ export function maskSendGridKey(apiKey) {
   return `SG.${'•'.repeat(12)}${tail}`
 }
 
-export function maskGenericApiKey(apiKey) {
+export function maskGenericApiKey(apiKey, { visiblePrefix = 0 } = {}) {
   if (!apiKey) return null
   const trimmed = String(apiKey).trim()
   if (trimmed.length <= 8) return '•'.repeat(trimmed.length)
-  return `${'•'.repeat(Math.min(12, trimmed.length - 4))}${trimmed.slice(-4)}`
+  const prefix =
+    visiblePrefix > 0 && trimmed.length > visiblePrefix + 4
+      ? `${trimmed.slice(0, visiblePrefix)}…`
+      : ''
+  return `${prefix}${'•'.repeat(Math.min(12, trimmed.length - 4))}${trimmed.slice(-4)}`
 }
