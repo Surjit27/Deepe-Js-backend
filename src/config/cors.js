@@ -3,7 +3,13 @@
  * @param {string[]} allowList
  * @param {boolean} isProd
  */
+export function normalizeOriginHeader(origin) {
+  if (!origin || typeof origin !== 'string') return undefined
+  return origin.trim().replace(/\/$/, '')
+}
+
 export function isCorsOriginAllowed(origin, allowList, isProd) {
+  origin = normalizeOriginHeader(origin)
   if (!origin) return true
   if (allowList.includes(origin)) return true
 
