@@ -47,6 +47,7 @@ export async function listClientHistory(clientUserId, domain, query = {}) {
     total,
     limit: parsed.limit,
     offset: parsed.offset,
+    searchQ: parsed.q || undefined,
     sort: parsed.sortKey,
     order: parsed.order === 'ASC' ? 'asc' : 'desc',
   }
