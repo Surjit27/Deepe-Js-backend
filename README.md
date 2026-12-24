@@ -21,6 +21,9 @@ Express API — PostgreSQL + MongoDB + Redis (BullMQ). **Runs in Docker** (API +
 **Scheduler:** [docs/SCHEDULER.md](docs/SCHEDULER.md)  
 **Server utilities:** [docs/SERVER_UTILS.md](docs/SERVER_UTILS.md)  
 **End-of-year smoke:** [docs/END_OF_YEAR_SMOKE.md](docs/END_OF_YEAR_SMOKE.md)  
+**Holiday ops:** [docs/HOLIDAY_OPS.md](docs/HOLIDAY_OPS.md)  
+**GitHub index flow:** [docs/GITHUB_INDEX_FLOW.md](docs/GITHUB_INDEX_FLOW.md)  
+**January smoke:** [docs/JAN_SMOKE.md](docs/JAN_SMOKE.md)  
 **GitHub integration branch:** `main`.
 
 ## Requirements
