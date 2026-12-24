@@ -17,4 +17,6 @@ Python worker runs **outside** this Compose file on port **4100** unless you add
 
 Restart Redis container if BullMQ jobs stop dequeuing without API errors.
 
+See [HOLIDAY_OPS.md](./HOLIDAY_OPS.md) when pausing the stack over a break.
+
 *Last updated: 2026-12-11*
