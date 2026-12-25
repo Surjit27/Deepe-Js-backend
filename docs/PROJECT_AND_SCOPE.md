@@ -135,6 +135,10 @@ Optional Node-on-host dev: Node 20+, `npm run docker:db`, Redis up, `npm run dev
 | **Scheduler** | [SCHEDULER.md](./SCHEDULER.md) |
 | **Server utilities** | [SERVER_UTILS.md](./SERVER_UTILS.md) |
 | **End-of-year smoke** | [END_OF_YEAR_SMOKE.md](./END_OF_YEAR_SMOKE.md) |
+| **Holiday ops** | [HOLIDAY_OPS.md](./HOLIDAY_OPS.md) |
+| **Integration flow** | [INTEGRATION_FLOW.md](./INTEGRATION_FLOW.md) |
+| **GitHub index** | [GITHUB_INDEX_FLOW.md](./GITHUB_INDEX_FLOW.md) |
+| **January smoke** | [JAN_SMOKE.md](./JAN_SMOKE.md) |
 
 When system scope changes, update the matching sections in **all three** `PROJECT_AND_SCOPE.md` copies and bump the *Last updated* line below.
 
@@ -152,4 +156,4 @@ This does **not** modify global Git configuration.
 
 ---
 
-*Last updated: 2026-12-23 — keep in sync with sibling copies in `Frontend/docs/` and `Python-backend/docs/` when system scope changes.*
+*Last updated: 2026-12-28 — keep in sync with sibling copies in `Frontend/docs/` and `Python-backend/docs/` when system scope changes.*
