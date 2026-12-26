@@ -11,4 +11,6 @@ Lock down **signup** rate limits before exposing home portal to the public inter
 
 Rotate provider test keys after demos—email and API token screens persist secrets.
 
-*Last updated: 2026-12-07*
+Document impersonation exchange tokens as single-use and short-lived. Admin-only.
+
+*Last updated: 2026-12-26*
