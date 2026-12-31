@@ -10,3 +10,7 @@ Daily doc pass for days without commits. Cross-repo dates should stay aligned wi
 ## 2026-12-30
 
 - After `git pull`, run `npx prisma migrate deploy` before hitting `/api/health`.
+
+## 2026-12-31
+
+- Low-traffic: see [HOLIDAY_OPS.md](./HOLIDAY_OPS.md); ensure Redis volume survives restarts if BullMQ jobs matter.
