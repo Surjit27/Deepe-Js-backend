@@ -14,3 +14,7 @@ Daily doc pass for days without commits. Cross-repo dates should stay aligned wi
 ## 2026-12-31
 
 - Low-traffic: see [HOLIDAY_OPS.md](./HOLIDAY_OPS.md); ensure Redis volume survives restarts if BullMQ jobs matter.
+
+## 2027-01-01
+
+- Smoke admin **feature flags** route once; confirm [FEATURE_FLAGS.md](./FEATURE_FLAGS.md) matches live handlers.
