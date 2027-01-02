@@ -156,4 +156,4 @@ This does **not** modify global Git configuration.
 
 ---
 
-*Last updated: 2026-12-28 — keep in sync with sibling copies in `Frontend/docs/` and `Python-backend/docs/` when system scope changes.*
+*Last updated: 2027-01-02 — keep in sync with sibling copies in `Frontend/docs/` and `Python-backend/docs/` when system scope changes.*
