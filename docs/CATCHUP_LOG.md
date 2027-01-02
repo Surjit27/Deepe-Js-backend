@@ -18,3 +18,7 @@ Daily doc pass for days without commits. Cross-repo dates should stay aligned wi
 ## 2027-01-01
 
 - Smoke admin **feature flags** route once; confirm [FEATURE_FLAGS.md](./FEATURE_FLAGS.md) matches live handlers.
+
+## 2027-01-02
+
+- Run [JAN_SMOKE.md](./JAN_SMOKE.md); spot-check history API `limit` / `offset` on a large tenant.
